@@ -2,9 +2,9 @@
   "meta": {
     "lottery_type": 2,
     "lottery_name": "澳门六合彩",
-    "exported_at": "2026-12-06T05:19:47.070992+00:00",
-    "period_count": 118,
-    "real_period_count": 118,
+    "exported_at": "2026-12-07T04:16:38.383688+00:00",
+    "period_count": 119,
+    "real_period_count": 119,
     "synthetic_period_count": 0,
     "zodiac_map_years": [
       2020,
@@ -19,6 +19,71 @@
     "note": "Zodiac maps formula-derived from the 2026=马年 anchor (see derive_zodiac.py); cross-checked against two independent aggregators for 2025 and 2026, exact match on all 12 zodiacs."
   },
   "periods": [
+    {
+      "period_id": 2026340,
+      "lottery_name": "澳门六合彩",
+      "draw_date": "2026-12-06 21:32:00",
+      "source_domain": "6xr4in4.xn--eck6e6bcfa3628cg56c.xn--q9jyb4c",
+      "fetched_at": "2026-12-07 04:16:38",
+      "numbers": [
+        {
+          "position": 1,
+          "ball": 24,
+          "zodiac": "羊",
+          "wuxing": "木",
+          "wave": "红",
+          "odd_even": "双"
+        },
+        {
+          "position": 2,
+          "ball": 45,
+          "zodiac": "狗",
+          "wuxing": "水",
+          "wave": "红",
+          "odd_even": "单"
+        },
+        {
+          "position": 3,
+          "ball": 1,
+          "zodiac": "马",
+          "wuxing": "水",
+          "wave": "红",
+          "odd_even": "单"
+        },
+        {
+          "position": 4,
+          "ball": 26,
+          "zodiac": "蛇",
+          "wuxing": "金",
+          "wave": "蓝",
+          "odd_even": "双"
+        },
+        {
+          "position": 5,
+          "ball": 3,
+          "zodiac": "龙",
+          "wuxing": "火",
+          "wave": "蓝",
+          "odd_even": "单"
+        },
+        {
+          "position": 6,
+          "ball": 30,
+          "zodiac": "牛",
+          "wuxing": "水",
+          "wave": "红",
+          "odd_even": "双"
+        },
+        {
+          "position": 7,
+          "ball": 27,
+          "zodiac": "龙",
+          "wuxing": "金",
+          "wave": "绿",
+          "odd_even": "单"
+        }
+      ]
+    },
     {
       "period_id": 2026339,
       "lottery_name": "澳门六合彩",
