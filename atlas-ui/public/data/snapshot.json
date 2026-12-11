@@ -2,7 +2,7 @@
   "meta": {
     "lottery_type": 2,
     "lottery_name": "澳门六合彩",
-    "exported_at": "2026-12-11T03:34:56.191559+00:00",
+    "exported_at": "2026-12-11T05:07:52.329833+00:00",
     "period_count": 121,
     "real_period_count": 121,
     "synthetic_period_count": 0,
@@ -24,7 +24,7 @@
       "lottery_name": "澳门六合彩",
       "draw_date": "2026年12月11日21时32分 星期五",
       "source_domain": "82hats7.66852.cc:8443",
-      "fetched_at": "2026-12-11 03:34:56",
+      "fetched_at": "2026-12-11 05:07:52",
       "numbers": [
         {
           "position": 1,
